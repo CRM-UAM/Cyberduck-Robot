@@ -1,5 +1,7 @@
 # Cyberduck-Robot
 
+<img width="966" height="820" alt="photo02" src="https://github.com/user-attachments/assets/02b78dbf-ad4b-412c-9a4c-0527d4479025" />
+
 ## Disclaimer
 
 The information displayed here is provided as is, you are using it at your own risk. Under no circumstances shall the author be liable for any kind of damages resulting from the use, misuse or inability to use of this code and information even though if the author had previously adivsed of the possibility of such damages.
